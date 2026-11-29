@@ -1,0 +1,9 @@
+{
+	ingredientPattern: "B",
+	ingredients: {
+		"B": { type: "item", code: "game:rawbrick-*", name: "type", allowedVariants: [ "blue", "fire", "red" ] }
+	},
+	width: 1,
+	height: 1,
+	output: { type: "item", code: "game:clay-{type}", quantity: 4 }
+}
