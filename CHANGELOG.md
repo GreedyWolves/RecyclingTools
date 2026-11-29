@@ -19,6 +19,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Enhanced stonepath crafting (stairs creation) - *Added in 1.4.3*
 - Economic balance fixes for tool dismantling - *Fixed in 1.4.3*
 
+## [1.6.0] - 2026-11-29
+
+### Added
+- Recipe to disassemble unfired bricks back into clay
+
+### Changed
+- Tool dismantling now requires the chisel to be placed above the tool (recipes are no longer shapeless)
+
+### Fixed
+- Hammer no longer gets dismantled when used with a chisel in other recipes (e.g. stone bricks)
+- Blackguard shortsword recycling now uses the correct item code from VS 1.22 (`blade-blackguard-iron`)
+- Removed missing texture warning for metal scrap shape
+
 ## [1.5.0] - 2026-11-01
 
 ### Added

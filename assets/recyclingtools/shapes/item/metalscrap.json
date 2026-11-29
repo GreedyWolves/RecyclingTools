@@ -2,7 +2,7 @@
   "textureWidth": 16,
   "textureHeight": 16,
   "textures": {
-    "texture": "game:block/metal/ingot/{metal}"
+    "texture": "game:block/metal/ingot/copper"
   },
   "elements": [
     {
