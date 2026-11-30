@@ -19,6 +19,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Enhanced stonepath crafting (stairs creation) - *Added in 1.4.3*
 - Economic balance fixes for tool dismantling - *Fixed in 1.4.3*
 
+## [1.6.1] - 2026-12-01
+
+### Fixed
+- Crash when opening the handbook page of the iron short blade head (VS 1.22): the recycling recipe used an unresolved `{metal}` placeholder in its output.
+- Short sword recipes now target `blade-blackguard-iron` — the short blade item was renamed in VS 1.22, so the old recipes never matched.
+- Replaced single-variant wildcards with exact item codes in short blade / blackguard recipes.
+
 ## [1.6.0] - 2026-11-29
 
 ### Added
