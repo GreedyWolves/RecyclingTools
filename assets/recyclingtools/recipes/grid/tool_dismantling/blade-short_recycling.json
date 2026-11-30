@@ -4,11 +4,11 @@
     "recipeGroup": 1321,
     "ingredients": {
       "C": {"type": "item", "code": "game:chisel-*", "isTool": true, "toolDurabilityCost": 5, "allowedVariants": ["tinbronze","bismuthbronze","blackbronze"]},
-      "B": {"type": "item", "code": "game:blade-blackguard-*", "name": "metal", "allowedVariants": ["iron"]}
+      "B": {"type": "item", "code": "game:blade-blackguard-iron"}
     },
     "width": 1,
     "height": 2,
-    "output": {"type": "item", "code": "recyclingtools:metalscrap-{metal}", "quantity": 6},
+    "output": {"type": "item", "code": "recyclingtools:metalscrap-iron", "quantity": 6},
     "name": "Recycle blade-blackguard into scrap bits",
     "shapeless": true,
     "showInCreatedBy": true
@@ -18,11 +18,11 @@
     "recipeGroup": 1322,
     "ingredients": {
       "C": {"type": "item", "code": "game:chisel-*", "isTool": true, "toolDurabilityCost": 5, "allowedVariants": ["iron","meteoriciron"]},
-      "B": {"type": "item", "code": "game:blade-blackguard-*", "name": "metal", "allowedVariants": ["iron"]}
+      "B": {"type": "item", "code": "game:blade-blackguard-iron"}
     },
     "width": 1,
     "height": 2,
-    "output": {"type": "item", "code": "recyclingtools:metalscrap-{metal}", "quantity": 6},
+    "output": {"type": "item", "code": "recyclingtools:metalscrap-iron", "quantity": 6},
     "name": "Recycle blade-blackguard into scrap bits",
     "shapeless": true,
     "showInCreatedBy": true
@@ -32,11 +32,11 @@
     "recipeGroup": 1323,
     "ingredients": {
       "C": {"type": "item", "code": "game:chisel-*", "isTool": true, "toolDurabilityCost": 2, "allowedVariants": ["steel"]},
-      "B": {"type": "item", "code": "game:blade-blackguard-*", "name": "metal", "allowedVariants": ["iron"]}
+      "B": {"type": "item", "code": "game:blade-blackguard-iron"}
     },
     "width": 1,
     "height": 2,
-    "output": {"type": "item", "code": "recyclingtools:metalscrap-{metal}", "quantity": 8},
+    "output": {"type": "item", "code": "recyclingtools:metalscrap-iron", "quantity": 8},
     "name": "Recycle blade-blackguard into scrap bits",
     "shapeless": true,
     "showInCreatedBy": true
