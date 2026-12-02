@@ -10,7 +10,6 @@
     "height": 2,
     "output": {"type": "item", "code": "recyclingtools:metalscrap-iron", "quantity": 6},
     "name": "Recycle blade-blackguard into scrap bits",
-    "shapeless": true,
     "showInCreatedBy": true
   },
   {
@@ -24,7 +23,6 @@
     "height": 2,
     "output": {"type": "item", "code": "recyclingtools:metalscrap-iron", "quantity": 6},
     "name": "Recycle blade-blackguard into scrap bits",
-    "shapeless": true,
     "showInCreatedBy": true
   },
   {
@@ -38,7 +36,6 @@
     "height": 2,
     "output": {"type": "item", "code": "recyclingtools:metalscrap-iron", "quantity": 8},
     "name": "Recycle blade-blackguard into scrap bits",
-    "shapeless": true,
     "showInCreatedBy": true
   }
 ]

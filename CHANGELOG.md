@@ -19,6 +19,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Enhanced stonepath crafting (stairs creation) - *Added in 1.4.3*
 - Economic balance fixes for tool dismantling - *Fixed in 1.4.3*
 
+## [1.6.2] - 2026-12-02
+
+### Fixed
+- Tools could be accidentally dismantled (e.g. a hammer) when combined with a chisel in the crafting grid in an unintended layout.
+
+### Changed
+- Tool dismantling recipes are no longer shapeless: place the chisel **above** the tool in the crafting grid.
+
 ## [1.6.1] - 2026-12-01
 
 ### Fixed
