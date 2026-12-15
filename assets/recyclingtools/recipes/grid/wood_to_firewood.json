@@ -1,0 +1,182 @@
+[
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:debarkedlog-*-ud", "name": "wood", "skipVariants": ["aged","veryaged","rotten","veryrotten","kapok","purpleheart","ebony"]}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:firewood", "quantity": 4},
+    "name": "Chop debarked log into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:debarkedlog-*-ud", "name": "wood", "allowedVariants": ["kapok","purpleheart","ebony"]}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:firewood", "quantity": 3},
+    "name": "Chop debarked tropical log into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:debarkedlog-aged-ud"}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:agedfirewood", "quantity": 4},
+    "name": "Chop aged debarked log into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:logquad-placed-*-ud", "name": "wood", "skipVariants": ["aged","kapok","purpleheart","ebony"]}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:firewood", "quantity": 4},
+    "name": "Chop log quad into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:logquad-placed-*-ud", "name": "wood", "allowedVariants": ["kapok","purpleheart","ebony"]}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:firewood", "quantity": 3},
+    "name": "Chop tropical log quad into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:logquad-placed-aged-ud"}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:agedfirewood", "quantity": 4},
+    "name": "Chop aged log quad into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:logquad-debarked-*-ud", "name": "wood", "skipVariants": ["aged","kapok","purpleheart","ebony"]}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:firewood", "quantity": 4},
+    "name": "Chop debarked log quad into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:logquad-debarked-*-ud", "name": "wood", "allowedVariants": ["kapok","purpleheart","ebony"]}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:firewood", "quantity": 3},
+    "name": "Chop debarked tropical log quad into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:logquad-debarked-aged-ud"}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:agedfirewood", "quantity": 4},
+    "name": "Chop aged debarked log quad into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:logquad-barkedcorner-*-north", "name": "wood", "skipVariants": ["aged","kapok","purpleheart","ebony"]}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:firewood", "quantity": 4},
+    "name": "Chop log quad corner into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:logquad-barkedcorner-*-north", "name": "wood", "allowedVariants": ["kapok","purpleheart","ebony"]}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:firewood", "quantity": 3},
+    "name": "Chop tropical log quad corner into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:logquad-barkedcorner-aged-north"}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:agedfirewood", "quantity": 4},
+    "name": "Chop aged log quad corner into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:logquad-debarkedcorner-*-north", "name": "wood", "skipVariants": ["aged","kapok","purpleheart","ebony"]}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:firewood", "quantity": 4},
+    "name": "Chop debarked log quad corner into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:logquad-debarkedcorner-*-north", "name": "wood", "allowedVariants": ["kapok","purpleheart","ebony"]}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:firewood", "quantity": 3},
+    "name": "Chop debarked tropical log quad corner into firewood",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "A,L",
+    "ingredients": {
+      "A": {"type": "item", "tags": ["tool-axe"], "isTool": true},
+      "L": {"type": "block", "code": "game:logquad-debarkedcorner-aged-north"}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:agedfirewood", "quantity": 4},
+    "name": "Chop aged debarked log quad corner into firewood",
+    "showInCreatedBy": true
+  }  
+]

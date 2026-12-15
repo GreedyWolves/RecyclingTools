@@ -19,6 +19,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Enhanced stonepath crafting (stairs creation) - *Added in 1.4.3*
 - Economic balance fixes for tool dismantling - *Fixed in 1.4.3*
 
+## [1.7.0] - 2026-12-15
+
+### Added
+- Chop debarked logs, log quads, debarked log quads and their corner variants into firewood with an axe (axe placed above the block).
+  - Regular wood: 4 firewood; kapok, purpleheart, ebony: 3 firewood; aged wood: 4 aged firewood — same yields as vanilla logs.
+  
 ## [1.6.2] - 2026-12-02
 
 ### Fixed
