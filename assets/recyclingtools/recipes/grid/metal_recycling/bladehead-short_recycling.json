@@ -15,24 +15,24 @@
     "ingredientPattern": "C,B",
     "ingredients": {
       "C": {"type": "item", "code": "game:chisel-*", "isTool": true, "toolDurabilityCost": 5, "allowedVariants": ["iron","meteoriciron"]},
-      "B": {"type": "item", "code": "game:blade-blackguard-iron"}
+      "B": {"type": "item", "code": "game:bladehead-short-iron"}
     },
     "width": 1,
     "height": 2,
     "output": {"type": "item", "code": "game:metalbit-iron", "quantity": 4},
-    "name": "Recycle blackguard into metal bits",
+    "name": "Recycle bladehead-short into metal bits",
     "showInCreatedBy": true
   },
   {
     "ingredientPattern": "C,B",
     "ingredients": {
       "C": {"type": "item", "code": "game:chisel-*", "isTool": true, "toolDurabilityCost": 2, "allowedVariants": ["steel"]},
-      "B": {"type": "item", "code": "game:blade-blackguard-iron"}
+      "B": {"type": "item", "code": "game:bladehead-short-iron"}
     },
     "width": 1,
     "height": 2,
     "output": {"type": "item", "code": "game:metalbit-iron", "quantity": 5},
-    "name": "Recycle blackguard into metal bits",
+    "name": "Recycle bladehead-short into metal bits",
     "showInCreatedBy": true
   }
 ]

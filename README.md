@@ -46,7 +46,7 @@ Chisel above a tool head. The chisel tier limits which metals you can work, and 
 | Arrowhead | 1 | 2 |
 | Pounder cap | 8–10 | 11 |
 | Helve hammer head | 19 | 21 |
-| Short blade head (iron) | 4 | – |
+| Short blade head (iron) | 4 | 5 |
 
 ### Finished metal tools → metal scrap
 

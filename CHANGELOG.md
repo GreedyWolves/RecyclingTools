@@ -19,6 +19,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Enhanced stonepath crafting (stairs creation) - *Added in 1.4.3*
 - Economic balance fixes for tool dismantling - *Fixed in 1.4.3*
 
+## [1.7.1] - 2026-12-15
+
+### Fixed
+- Recipe conflict for the blackguard sword: it was listed both as a metal bit source and a scrap source with the same chisel and layout. Finished swords now only dismantle into metal scrap.
+- Iron short blade heads can now be recycled with iron, meteoric iron and steel chisels (previously bronze chisels only).
+
+### Changed
+- Removed non-existent silver/gold variants from falx blade head recycling.
+
 ## [1.7.0] - 2026-12-15
 
 ### Added
