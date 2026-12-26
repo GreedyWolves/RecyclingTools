@@ -12,6 +12,8 @@ A Vintage Story content mod that lets you recycle worn-out or outdated equipment
 - **Unfired bricks → clay**
 - **Stone paths → slabs and stairs**
 - **Debarked logs, log quads and corners → firewood** – for charcoal production
+- **Steel bits → blister steel ingot** – hammer 20 steel or blister steel bits into an ingot
+- **xSkills: metal bits in the forge** – heat metal bits for xSkills bit forging
 
 All metal recipes work with copper, tin bronze, bismuth bronze, black bronze, gold, silver, iron, meteoric iron and steel – where the vanilla item exists in that metal.
 

@@ -1,0 +1,26 @@
+[
+  {
+    "ingredientPattern": "H,B",
+    "ingredients": {
+      "H": {"type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 20},
+      "B": {"type": "item", "code": "game:metalbit-steel", "quantity": 20}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:ingot-blistersteel", "quantity": 1},
+    "name": "Hammer steel bits into a blister steel ingot",
+    "showInCreatedBy": true
+  },
+  {
+    "ingredientPattern": "H,B",
+    "ingredients": {
+      "H": {"type": "item", "tags": ["tool-hammer"], "isTool": true, "toolDurabilityCost": 20},
+      "B": {"type": "item", "code": "game:metalbit-blistersteel", "quantity": 20}
+    },
+    "width": 1,
+    "height": 2,
+    "output": {"type": "item", "code": "game:ingot-blistersteel", "quantity": 1},
+    "name": "Hammer blister steel bits into a blister steel ingot",
+    "showInCreatedBy": true
+  }
+]
