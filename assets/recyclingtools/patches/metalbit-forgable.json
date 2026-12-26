@@ -1,0 +1,9 @@
+[
+  {
+    "op": "add",
+    "path": "/attributes/forgable",
+    "value": true,
+    "file": "game:itemtypes/resource/metalbit.json",
+    "dependsOn": [{ "modid": "xskillsfork" }]
+  }
+]
