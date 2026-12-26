@@ -7,17 +7,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [Unreleased]
+
 ### Planned Features
+- Recycling of ruined swords from ruins (gladius, arming sword, claymore, sabre) and the forlorn sword
 - Configurable metal bit quantities via config file
 - Optional stick recovery from dismantling as separate recipes
 - Support for modded metals from other mods
-- **Container recycling for baskets and other storage items**
 - Recipe adaptation based on tool durability (more recovery for less worn tools)
-- ~~Enhanced stonepath processing~~ ✅ *Implemented in 1.4.3*
 
-### Recently Completed
-- Enhanced stonepath crafting (stairs creation) - *Added in 1.4.3*
-- Economic balance fixes for tool dismantling - *Fixed in 1.4.3*
+## [1.8.0] - 2026-12-26
+
+### Added
+- Hammer 20 steel bits or 20 blister steel bits into a blister steel ingot (hammer placed above the stack, costs 20 hammer durability). The ingot still has to be refined into steel on the anvil, as in vanilla.
+- xSkills compatibility: metal bits can now be heated in the forge (one at a time), so they can be used for xSkills bit forging. Only active when xSkills Fork (`xskillsfork`) is installed.
 
 ## [1.7.1] - 2026-12-15
 
