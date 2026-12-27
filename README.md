@@ -52,7 +52,9 @@ Chisel above a tool head. The chisel tier limits which metals you can work, and 
 
 ### Finished metal tools → metal scrap
 
-Chisel above a complete tool: axe, pickaxe, shovel, hoe, hammer, saw, scythe, knife, cleaver, prospecting pick, spear, wrench, crowbar, metal tongs, falx and blackguard sword.
+Chisel above a complete tool: axe, pickaxe, shovel, hoe, hammer, saw, scythe, knife, cleaver, prospecting pick, spear, shears, wrench, crowbar, metal tongs, falx and blackguard sword.
+
+The same chisel tiers and durability costs apply as for tool heads (see the table above).
 
 - Produces **6 metal scrap** (8 with a steel chisel), arrows give 1 (2)
 - **2 metal scrap → 1 metal bit** (crafting grid)
