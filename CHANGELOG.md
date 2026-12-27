@@ -14,6 +14,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Support for modded metals from other mods
 - Recipe adaptation based on tool durability (more recovery for less worn tools)
 
+## [1.8.2] - 2026-12-27
+
+### Added
+- Shears recycling (all metals): place a chisel above the shears to get 6 metal scrap, or 8 with a steel chisel.
+
+### Fixed
+- Chisel tiers work again on Vintage Story 1.22. The game treated every chisel the same in most recycling recipes, so:
+  - steel chisels gave no bonus metal and wore out as fast as other chisels,
+  - low-tier chisels could cut metals above their tier (e.g. a copper chisel could recycle steel tools).
+
+### Technical
+- Chisel ingredients in all metal recipes now have their own `name`. Since VS 1.22 the game clears `allowedVariants` on every ingredient when it expands a named wildcard such as `{metal}`, which removed the chisel tier restriction.
+
 ## [1.8.1] - 2026-12-27
 
 ### Fixed
