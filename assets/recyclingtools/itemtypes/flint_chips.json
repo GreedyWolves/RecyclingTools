@@ -13,7 +13,7 @@
       "groupBy": ["salvage", "recycling"],
       "extraSections": [{
         "title": "How to obtain",
-        "text": "Use a hammer above flint tools in crafting grid:\n\n• 1 flint axes → 3 flint chip\n• 1 flint shovels → 3 flint chip\n• 1 flint knives → 3 flint chip\n• 1 flint hoes → 3 flint chip\n• 1 flint spears → 3 flint chip\n• 2 flint arrows → 1 flint chip\n\nThe hammer will lose 25-30 durability per use."
+        "text": "Use a hammer above flint tools in crafting grid:\n\n• 1 flint axes → 3 flint chip\n• 1 flint shovels → 3 flint chip\n• 1 flint knives → 3 flint chip\n• 1 flint hoes → 3 flint chip\n• 1 flint spears → 3 flint chip\n• 2 flint arrows → 1 flint chip\n\nThe hammer will lose 10 durability per use."
       }]
     },
     "createdBy": [{
