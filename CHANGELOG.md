@@ -7,14 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [Unreleased]
-
 ### Planned Features
 - Recycling of ruined swords from ruins (gladius, arming sword, claymore, sabre) and the forlorn sword
 - Configurable metal bit quantities via config file
 - Optional stick recovery from dismantling as separate recipes
 - Support for modded metals from other mods
 - Recipe adaptation based on tool durability (more recovery for less worn tools)
+
+## [1.8.1] - 2026-12-27
+
+### Fixed
+- Flint chips handbook page now shows the correct hammer durability cost (10)
 
 ## [1.8.0] - 2026-12-26
 
