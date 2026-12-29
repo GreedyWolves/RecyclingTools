@@ -1,5 +1,6 @@
 [
   {
+    "enabled": true,
     "ingredientPattern": "C,B",
     "ingredients": {
       "C": {"type": "item", "code": "game:chisel-*", "name": "chisel", "isTool": true, "toolDurabilityCost": 5, "allowedVariants": ["copper"]},
@@ -14,6 +15,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "C,B",
     "ingredients": {
       "C": {"type": "item", "code": "game:chisel-*", "name": "chisel", "isTool": true, "toolDurabilityCost": 5, "allowedVariants": ["tinbronze","bismuthbronze","blackbronze"]},
@@ -26,6 +28,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "C,B",
     "ingredients": {
       "C": {"type": "item", "code": "game:chisel-*", "name": "chisel", "isTool": true, "toolDurabilityCost": 5, "allowedVariants": ["iron","meteoriciron"]},
@@ -38,6 +41,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "C,B",
     "ingredients": {
       "C": {"type": "item","code": "game:chisel-*", "name": "chisel", "isTool": true, "toolDurabilityCost": 2, "allowedVariants": ["steel"]},

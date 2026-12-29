@@ -8,5 +8,13 @@
   "item-metalscrap-steel": "Steel Scrap",
   "item-metalscrap-silver": "Silver Scrap",
   "item-metalscrap-gold": "Gold Scrap",
-  "item-flint_chips": "Flint Chips"
+  "item-flint_chips": "Flint Chips",
+  "config-metal-tools": "Metal tool recycling",
+  "config-metal-tools-desc": "Dismantling metal tools, tool heads and helve hammers. Turning metal scrap into bits always stays enabled. Reload the world to apply.",
+  "config-flint-tools": "Flint tool recycling",
+  "config-flint-tools-desc": "Breaking flint tools and arrows into flint chips. Reload the world to apply.",
+  "config-containers": "Container recycling",
+  "config-containers-desc": "Taking apart linen sacks, hunter's bags and backpacks. Reload the world to apply.",
+  "config-extras": "Extra recipes",
+  "config-extras-desc": "Stone paths, unfired bricks, firewood and steel bits. Reload the world to apply."
 }

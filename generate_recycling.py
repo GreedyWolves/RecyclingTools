@@ -14,9 +14,10 @@ def generate_recycling_recipe(name, base_output, better_output):
     recipes = [
         # Miedziane dłuto - tylko miękkie metale
         {
+            "enabled": True,
             "ingredientPattern": "C,B",
             "ingredients": {
-                "C": { "type": "item", "code": "game:chisel-*", "name": "chisel", "isTool": true, "toolDurabilityCost": 5, "allowedVariants": ["copper"]},
+                "C": { "type": "item", "code": "game:chisel-*", "name": "chisel", "isTool": True, "toolDurabilityCost": 5, "allowedVariants": ["copper"]},
                 "B": { "type": "item", "code": f"game:{name}-*", "name": "metal", "allowedVariants": ["silver", "gold", "copper", "tinbronze", "bismuthbronze", "blackbronze"]}
             },
             "width": 1,
@@ -32,9 +33,10 @@ def generate_recycling_recipe(name, base_output, better_output):
         },
         # Brązowe dłuta - miękkie metale + żelazo
         {
+            "enabled": True,
             "ingredientPattern": "C,B",
             "ingredients": {
-                "C": { "type": "item", "code": "game:chisel-*", "name": "chisel", "isTool": true, "toolDurabilityCost": 5, "allowedVariants": ["tinbronze", "bismuthbronze", "blackbronze"]},
+                "C": { "type": "item", "code": "game:chisel-*", "name": "chisel", "isTool": True, "toolDurabilityCost": 5, "allowedVariants": ["tinbronze", "bismuthbronze", "blackbronze"]},
                 "B": { "type": "item", "code": f"game:{name}-*", "name": "metal", "allowedVariants": ["silver", "gold", "copper", "tinbronze", "bismuthbronze", "blackbronze", "iron"]}
             },
             "width": 1,
@@ -50,9 +52,10 @@ def generate_recycling_recipe(name, base_output, better_output):
         },
         # Żelazne dłuta - wszystkie metale
         {
+            "enabled": True,
             "ingredientPattern": "C,B",
             "ingredients": {
-                "C": { "type": "item", "code": "game:chisel-*", "name": "chisel", "isTool": true, "toolDurabilityCost": 5, "allowedVariants": ["iron", "meteoriciron"]},
+                "C": { "type": "item", "code": "game:chisel-*", "name": "chisel", "isTool": True, "toolDurabilityCost": 5, "allowedVariants": ["iron", "meteoriciron"]},
                 "B": { "type": "item", "code": f"game:{name}-*", "name": "metal", "allowedVariants": ["silver", "gold", "copper", "tinbronze", "bismuthbronze", "blackbronze", "iron", "meteoriciron", "steel"]}
             },
             "width": 1,
@@ -68,9 +71,10 @@ def generate_recycling_recipe(name, base_output, better_output):
         },
         # Stalowe dłuto - wszystkie metale, mniejsze zużycie, lepszy odzysk
         {
+            "enabled": True,
             "ingredientPattern": "C,B",
             "ingredients": {
-                "C": { "type": "item", "code": "game:chisel-*", "name": "chisel", "isTool": true, "toolDurabilityCost": 2, "allowedVariants": ["steel"]},
+                "C": { "type": "item", "code": "game:chisel-*", "name": "chisel", "isTool": True, "toolDurabilityCost": 2, "allowedVariants": ["steel"]},
                 "B": { "type": "item", "code": f"game:{name}-*", "name": "metal", "allowedVariants": ["silver", "gold", "copper", "tinbronze", "bismuthbronze", "blackbronze", "iron", "meteoriciron", "steel"]}
             },
             "width": 1,

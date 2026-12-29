@@ -8,5 +8,13 @@
   "item-metalscrap-steel": "Złom stalowy",
   "item-metalscrap-silver": "Złom srebrny",
   "item-metalscrap-gold": "Złom złoty",
-  "item-flint_chips": "Kawałki kremienia"
+  "item-flint_chips": "Kawałki kremienia",
+  "config-metal-tools": "Recykling metalowych narzędzi",
+  "config-metal-tools-desc": "Rozbieranie metalowych narzędzi, ich głowic i młotów dźwigniowych. Przerabianie złomu na kawałki metalu zawsze pozostaje włączone. Wczytaj świat ponownie, aby zastosować.",
+  "config-flint-tools": "Recykling krzemiennych narzędzi",
+  "config-flint-tools-desc": "Rozbijanie krzemiennych narzędzi i strzał na kawałki krzemienia. Wczytaj świat ponownie, aby zastosować.",
+  "config-containers": "Recykling pojemników",
+  "config-containers-desc": "Rozbieranie lnianych worków, toreb myśliwskich i plecaków. Wczytaj świat ponownie, aby zastosować.",
+  "config-extras": "Dodatkowe receptury",
+  "config-extras-desc": "Kamienne ścieżki, niewypalone cegły, drewno opałowe i kawałki stali. Wczytaj świat ponownie, aby zastosować."
 }

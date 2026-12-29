@@ -1,5 +1,6 @@
 [
   {
+    "enabled": true,
     "ingredientPattern": "H,A",
     "ingredients": {
       "H": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 10},
@@ -12,6 +13,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "H,S",
     "ingredients": {
       "H": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 10},
@@ -24,6 +26,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "H,K",
     "ingredients": {
       "H": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 10},
@@ -36,6 +39,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "H,O",
     "ingredients": {
       "H": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 10},
@@ -48,6 +52,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "H,P",
     "ingredients": {
       "H": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 10},
@@ -60,6 +65,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "H,R",
     "ingredients": {
       "H": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 10},
@@ -72,6 +78,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "H,R",
     "ingredients": {
       "H": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 10},
@@ -84,6 +91,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "H,R",
     "ingredients": {
       "H": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 10},
@@ -96,6 +104,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "H,S",
     "ingredients": {
       "H": { "type": "item", "code": "game:hammer-*", "isTool": true, "toolDurabilityCost": 10},

@@ -115,6 +115,19 @@ Same yields as chopping regular logs in vanilla.
 2. Place the ZIP file in your Vintage Story `Mods` folder
 3. Start the game
 
+## Configuration (optional)
+
+All recipes are enabled by default. To turn some of them off, install [Config Lib](https://mods.vintagestory.at/configlib) and change these settings in its in-game window:
+
+| Setting | Recipes |
+|---|---|
+| Metal tool recycling | metal tools, tool heads, helve hammers |
+| Flint tool recycling | flint tools and arrows |
+| Container recycling | linen sack, hunter's bag, backpacks |
+| Extra recipes | stone paths, unfired bricks, firewood, steel bits |
+
+Reload the world (or restart the server) to apply changes. On a server, only admins can change them. Turning metal scrap into metal bits always stays enabled.
+
 ## Compatibility
 
 - Vintage Story **1.22**
