@@ -1,5 +1,6 @@
 [
   {
+    "enabled": true,
     "ingredientPattern": "B DS",
     "recipeGroup": 1313,
     "ingredients": {
@@ -15,6 +16,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "BS",
     "recipeGroup": 1323,
     "ingredients": {
@@ -29,6 +31,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "BS",
     "recipeGroup": 1333,
     "ingredients": {

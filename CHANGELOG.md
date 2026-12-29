@@ -14,6 +14,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Support for modded metals from other mods
 - Recipe adaptation based on tool durability (more recovery for less worn tools)
 
+## [1.9.0] - 2026-12-29
+
+### Added
+- Optional [Config Lib](https://mods.vintagestory.at/configlib) support: turn off recipe groups you don't want (metal tools, flint tools, containers, extra recipes). Without it, all recipes stay enabled.
+
+### Fixed
+- `generate_recycling.py` no longer fails with a `NameError`
+
+### Technical
+- All recipes that can be turned off now have an explicit `"enabled": true`, because Config Lib can only change values that already exist
+
 ## [1.8.2] - 2026-12-27
 
 ### Added

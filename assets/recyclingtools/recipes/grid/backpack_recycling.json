@@ -1,5 +1,6 @@
 [
   {
+    "enabled": true,
     "ingredientPattern": "S,L",
     "recipeGroup": 1340,
     "ingredients": {
@@ -14,6 +15,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "K,L",
     "recipeGroup": 1340,
     "ingredients": {
@@ -28,6 +30,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "S,L",
     "recipeGroup": 1340,
     "ingredients": {
@@ -42,6 +45,7 @@
     "showInCreatedBy": true
   },
   {
+    "enabled": true,
     "ingredientPattern": "K,L",
     "recipeGroup": 1340,
     "ingredients": {

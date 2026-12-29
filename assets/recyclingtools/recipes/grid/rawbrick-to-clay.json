@@ -1,4 +1,5 @@
 {
+	enabled: true,
 	ingredientPattern: "B",
 	ingredients: {
 		"B": { type: "item", code: "game:rawbrick-*", name: "type", allowedVariants: [ "blue", "fire", "red" ] }

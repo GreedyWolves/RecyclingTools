@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "settings": [
+    {
+      "type": "boolean",
+      "code": "METAL_TOOLS",
+      "name": "metal-tools",
+      "ingui": "recyclingtools:config-metal-tools",
+      "comment": "recyclingtools:config-metal-tools-desc",
+      "default": true
+    },
+    {
+      "type": "boolean",
+      "code": "FLINT_TOOLS",
+      "name": "flint-tools",
+      "ingui": "recyclingtools:config-flint-tools",
+      "comment": "recyclingtools:config-flint-tools-desc",
+      "default": true
+    },
+    {
+      "type": "boolean",
+      "code": "CONTAINERS",
+      "name": "containers",
+      "ingui": "recyclingtools:config-containers",
+      "comment": "recyclingtools:config-containers-desc",
+      "default": true
+    },
+    {
+      "type": "boolean",
+      "code": "EXTRAS",
+      "name": "extras",
+      "ingui": "recyclingtools:config-extras",
+      "comment": "recyclingtools:config-extras-desc",
+      "default": true
+    }
+  ],
+  "patches": {
+    "boolean": {
+      "@recyclingtools:recipes/grid/metal_recycling/*": { "-/enabled": "METAL_TOOLS" },
+      "@recyclingtools:recipes/grid/tool_dismantling*": { "-/enabled": "METAL_TOOLS" },
+      "recyclingtools:recipes/grid/flint_chips_recycling.json": { "-/enabled": "FLINT_TOOLS" },
+      "recyclingtools:recipes/grid/backpack_recycling.json": { "-/enabled": "CONTAINERS" },
+      "recyclingtools:recipes/grid/hunterbackpack_recycling.json": { "-/enabled": "CONTAINERS" },
+      "recyclingtools:recipes/grid/linen_sack_recycling.json": { "-/enabled": "CONTAINERS" },
+      "recyclingtools:recipes/grid/metalbit_to_ingot.json": { "-/enabled": "EXTRAS" },
+      "recyclingtools:recipes/grid/rawbrick-to-clay.json": { "enabled": "EXTRAS" },
+      "recyclingtools:recipes/grid/recycling-stonepathslab.json": { "-/enabled": "EXTRAS" },
+      "recyclingtools:recipes/grid/wood_to_firewood.json": { "-/enabled": "EXTRAS" }
+    }
+  }
+}

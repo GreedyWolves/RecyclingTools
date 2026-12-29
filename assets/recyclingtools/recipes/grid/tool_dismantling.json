@@ -1,5 +1,6 @@
 [
   {
+    "enabled": true,
     "ingredientPattern": "A,T",
     "recipeGroup": 1313,
     "ingredients": {
